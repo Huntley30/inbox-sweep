@@ -1,0 +1,14 @@
+{
+  "inboxes": ["Downloads"],
+  "archive": "Documents",
+  "review": "",
+  "state_dir": "~/.inbox-sweep",
+  "categories": {
+    "Personal": "IDs, letters, household",
+    "Projects": "work in progress, one subfolder per project",
+    "Finance": "statements, receipts, taxes by year",
+    "Media": "photos, audio, video"
+  },
+  "cadence": {"every_weeks": 3, "weekday": "Monday", "time": "10:00"},
+  "ai_command": "claude"
+}

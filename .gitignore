@@ -1,0 +1,8 @@
+config.local.json
+plan*.json
+state/
+logs/
+manifests/
+*.tsv
+__pycache__/
+*.pyc
